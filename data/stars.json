@@ -1,0 +1,512 @@
+{
+ "78/xiaozhi-esp32": {
+  "archived": false,
+  "fullName": "78/xiaozhi-esp32",
+  "stars": 35119
+ },
+ "Aider-AI/aider": {
+  "archived": false,
+  "fullName": "Aider-AI/aider",
+  "stars": 50612
+ },
+ "Arize-ai/phoenix": {
+  "archived": false,
+  "fullName": "Arize-ai/phoenix",
+  "stars": 12817
+ },
+ "BloopAI/vibe-kanban": {
+  "archived": false,
+  "fullName": "BloopAI/vibe-kanban",
+  "stars": 29081
+ },
+ "ChromeDevTools/chrome-devtools-mcp": {
+  "archived": false,
+  "fullName": "ChromeDevTools/chrome-devtools-mcp",
+  "stars": 64787
+ },
+ "Comfy-Org/ComfyUI": {
+  "archived": false,
+  "fullName": "Comfy-Org/ComfyUI",
+  "stars": 153156
+ },
+ "Fission-AI/OpenSpec": {
+  "archived": false,
+  "fullName": "Fission-AI/OpenSpec",
+  "stars": 77868
+ },
+ "GLips/Figma-Context-MCP": {
+  "archived": false,
+  "fullName": "GLips/Figma-Context-MCP",
+  "stars": 16494
+ },
+ "Kilo-Org/kilocode": {
+  "archived": false,
+  "fullName": "Kilo-Org/kilocode",
+  "stars": 28412
+ },
+ "Leonxlnx/taste-skill": {
+  "archived": false,
+  "fullName": "Leonxlnx/taste-skill",
+  "stars": 133828
+ },
+ "MoonshotAI/kimi-code": {
+  "archived": false,
+  "fullName": "MoonshotAI/kimi-code",
+  "stars": 8497
+ },
+ "NVIDIA/garak": {
+  "archived": false,
+  "fullName": "NVIDIA/garak",
+  "stars": 13326
+ },
+ "NousResearch/hermes-agent": {
+  "archived": false,
+  "fullName": "NousResearch/hermes-agent",
+  "stars": 276409
+ },
+ "OpenHands/OpenHands": {
+  "archived": false,
+  "fullName": "OpenHands/OpenHands",
+  "stars": 96422
+ },
+ "PrefectHQ/fastmcp": {
+  "archived": false,
+  "fullName": "PrefectHQ/fastmcp",
+  "stars": 29130
+ },
+ "QwenLM/qwen-code": {
+  "archived": false,
+  "fullName": "QwenLM/qwen-code",
+  "stars": 31599
+ },
+ "RooCodeInc/Roomote": {
+  "archived": false,
+  "fullName": "RooCodeInc/Roomote",
+  "stars": 384
+ },
+ "SWE-agent/SWE-agent": {
+  "archived": false,
+  "fullName": "SWE-agent/SWE-agent",
+  "stars": 21041
+ },
+ "Skyvern-AI/skyvern": {
+  "archived": false,
+  "fullName": "Skyvern-AI/skyvern",
+  "stars": 23760
+ },
+ "aaif-goose/goose": {
+  "archived": false,
+  "fullName": "aaif-goose/goose",
+  "stars": 58257
+ },
+ "activepieces/activepieces": {
+  "archived": false,
+  "fullName": "activepieces/activepieces",
+  "stars": 26320
+ },
+ "ahujasid/mcp-for-blender": {
+  "archived": false,
+  "fullName": "ahujasid/mcp-for-blender",
+  "stars": 41556
+ },
+ "anomalyco/opencode": {
+  "archived": false,
+  "fullName": "anomalyco/opencode",
+  "stars": 236566
+ },
+ "anthropics/claude-code": {
+  "archived": false,
+  "fullName": "anthropics/claude-code",
+  "stars": 160542
+ },
+ "anthropics/claude-plugins-official": {
+  "archived": false,
+  "fullName": "anthropics/claude-plugins-official",
+  "stars": 50668
+ },
+ "anthropics/skills": {
+  "archived": false,
+  "fullName": "anthropics/skills",
+  "stars": 212480
+ },
+ "backnotprop/pstack": {
+  "archived": false,
+  "fullName": "backnotprop/pstack",
+  "stars": 9391
+ },
+ "bmad-code-org/BMAD-METHOD": {
+  "archived": false,
+  "fullName": "bmad-code-org/BMAD-METHOD",
+  "stars": 57409
+ },
+ "browser-use/browser-use": {
+  "archived": false,
+  "fullName": "browser-use/browser-use",
+  "stars": 124419
+ },
+ "ccusage/ccusage": {
+  "archived": false,
+  "fullName": "ccusage/ccusage",
+  "stars": 20057
+ },
+ "charmbracelet/crush": {
+  "archived": false,
+  "fullName": "charmbracelet/crush",
+  "stars": 29875
+ },
+ "cline/cline": {
+  "archived": false,
+  "fullName": "cline/cline",
+  "stars": 72372
+ },
+ "cloudflare/mcp-server-cloudflare": {
+  "archived": false,
+  "fullName": "cloudflare/mcp-server-cloudflare",
+  "stars": 4557
+ },
+ "continuedev/continue": {
+  "archived": false,
+  "fullName": "continuedev/continue",
+  "stars": 36736
+ },
+ "coze-dev/coze-studio": {
+  "archived": false,
+  "fullName": "coze-dev/coze-studio",
+  "stars": 21869
+ },
+ "deepseek-ai/deepseek-harness": {
+  "archived": false,
+  "fullName": "deepseek-ai/deepseek-harness",
+  "stars": 300685
+ },
+ "emilkowalski/skills": {
+  "archived": false,
+  "fullName": "emilkowalski/skills",
+  "stars": 68383
+ },
+ "exa-labs/exa-mcp-server": {
+  "archived": false,
+  "fullName": "exa-labs/exa-mcp-server",
+  "stars": 5373
+ },
+ "f/prompts.chat": {
+  "archived": false,
+  "fullName": "f/prompts.chat",
+  "stars": 181599
+ },
+ "farion1231/cc-switch": {
+  "archived": false,
+  "fullName": "farion1231/cc-switch",
+  "stars": 164244
+ },
+ "firecrawl/firecrawl": {
+  "archived": false,
+  "fullName": "firecrawl/firecrawl",
+  "stars": 224245
+ },
+ "firecrawl/firecrawl-mcp-server": {
+  "archived": false,
+  "fullName": "firecrawl/firecrawl-mcp-server",
+  "stars": 8143
+ },
+ "garrytan/gstack": {
+  "archived": false,
+  "fullName": "garrytan/gstack",
+  "stars": 145906
+ },
+ "getsentry/toolkit": {
+  "archived": false,
+  "fullName": "getsentry/toolkit",
+  "stars": 1017
+ },
+ "ggml-org/llama.cpp": {
+  "archived": false,
+  "fullName": "ggml-org/llama.cpp",
+  "stars": 140813
+ },
+ "github/copilot-cli": {
+  "archived": false,
+  "fullName": "github/copilot-cli",
+  "stars": 11614
+ },
+ "github/github-mcp-server": {
+  "archived": false,
+  "fullName": "github/github-mcp-server",
+  "stars": 35564
+ },
+ "github/spec-kit": {
+  "archived": false,
+  "fullName": "github/spec-kit",
+  "stars": 157055
+ },
+ "google-gemini/gemini-cli": {
+  "archived": false,
+  "fullName": "google-gemini/gemini-cli",
+  "stars": 110284
+ },
+ "heygen-com/hyperframes": {
+  "archived": false,
+  "fullName": "heygen-com/hyperframes",
+  "stars": 114322
+ },
+ "huggingface/skills": {
+  "archived": false,
+  "fullName": "huggingface/skills",
+  "stars": 11571
+ },
+ "iflow-ai/iflow-cli": {
+  "archived": false,
+  "fullName": "iflow-ai/iflow-cli",
+  "stars": 5055
+ },
+ "langflow-ai/langflow": {
+  "archived": false,
+  "fullName": "langflow-ai/langflow",
+  "stars": 157528
+ },
+ "langfuse/langfuse": {
+  "archived": false,
+  "fullName": "langfuse/langfuse",
+  "stars": 39078
+ },
+ "langgenius/dify": {
+  "archived": false,
+  "fullName": "langgenius/dify",
+  "stars": 163755
+ },
+ "lastmile-ai/mcp-agent": {
+  "archived": false,
+  "fullName": "lastmile-ai/mcp-agent",
+  "stars": 8614
+ },
+ "lidge-jun/opencodex": {
+  "archived": false,
+  "fullName": "lidge-jun/opencodex",
+  "stars": 19219
+ },
+ "makenotion/notion-mcp-server": {
+  "archived": false,
+  "fullName": "makenotion/notion-mcp-server",
+  "stars": 4759
+ },
+ "mattpocock/skills": {
+  "archived": false,
+  "fullName": "mattpocock/skills",
+  "stars": 357956
+ },
+ "mcp-use/mcp-use": {
+  "archived": false,
+  "fullName": "mcp-use/mcp-use",
+  "stars": 11108
+ },
+ "microsoft/PyRIT": {
+  "archived": false,
+  "fullName": "microsoft/PyRIT",
+  "stars": 5458
+ },
+ "microsoft/ai-agents-for-beginners": {
+  "archived": false,
+  "fullName": "microsoft/ai-agents-for-beginners",
+  "stars": 84159
+ },
+ "microsoft/playwright-mcp": {
+  "archived": false,
+  "fullName": "microsoft/playwright-mcp",
+  "stars": 41489
+ },
+ "mistralai/mistral-vibe": {
+  "archived": false,
+  "fullName": "mistralai/mistral-vibe",
+  "stars": 5779
+ },
+ "modelcontextprotocol/go-sdk": {
+  "archived": false,
+  "fullName": "modelcontextprotocol/go-sdk",
+  "stars": 5511
+ },
+ "modelcontextprotocol/inspector": {
+  "archived": false,
+  "fullName": "modelcontextprotocol/inspector",
+  "stars": 11567
+ },
+ "modelcontextprotocol/python-sdk": {
+  "archived": false,
+  "fullName": "modelcontextprotocol/python-sdk",
+  "stars": 25260
+ },
+ "modelcontextprotocol/servers": {
+  "archived": false,
+  "fullName": "modelcontextprotocol/servers",
+  "stars": 93199
+ },
+ "modelcontextprotocol/typescript-sdk": {
+  "archived": false,
+  "fullName": "modelcontextprotocol/typescript-sdk",
+  "stars": 13994
+ },
+ "n8n-io/n8n": {
+  "archived": false,
+  "fullName": "n8n-io/n8n",
+  "stars": 215637
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "archived": false,
+  "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "stars": 172720
+ },
+ "obra/superpowers": {
+  "archived": false,
+  "fullName": "obra/superpowers",
+  "stars": 344049
+ },
+ "ollama/ollama": {
+  "archived": false,
+  "fullName": "ollama/ollama",
+  "stars": 191500
+ },
+ "open-webui/mcpo": {
+  "archived": false,
+  "fullName": "open-webui/mcpo",
+  "stars": 4451
+ },
+ "open-webui/open-webui": {
+  "archived": false,
+  "fullName": "open-webui/open-webui",
+  "stars": 162172
+ },
+ "openai/codex": {
+  "archived": false,
+  "fullName": "openai/codex",
+  "stars": 140142
+ },
+ "openai/skills": {
+  "archived": false,
+  "fullName": "openai/skills",
+  "stars": 30815
+ },
+ "openclaw/openclaw": {
+  "archived": false,
+  "fullName": "openclaw/openclaw",
+  "stars": 396861
+ },
+ "opendatalab/MinerU": {
+  "archived": false,
+  "fullName": "opendatalab/MinerU",
+  "stars": 86098
+ },
+ "openinterpreter/openinterpreter": {
+  "archived": false,
+  "fullName": "openinterpreter/openinterpreter",
+  "stars": 69127
+ },
+ "oraios/serena": {
+  "archived": false,
+  "fullName": "oraios/serena",
+  "stars": 32543
+ },
+ "pbakaus/impeccable": {
+  "archived": false,
+  "fullName": "pbakaus/impeccable",
+  "stars": 131196
+ },
+ "plandex-ai/plandex": {
+  "archived": false,
+  "fullName": "plandex-ai/plandex",
+  "stars": 15942
+ },
+ "promptfoo/promptfoo": {
+  "archived": false,
+  "fullName": "promptfoo/promptfoo",
+  "stars": 28899
+ },
+ "punkpeye/awesome-mcp-servers": {
+  "archived": false,
+  "fullName": "punkpeye/awesome-mcp-servers",
+  "stars": 99610
+ },
+ "qdrant/qdrant": {
+  "archived": false,
+  "fullName": "qdrant/qdrant",
+  "stars": 36193
+ },
+ "remotion-dev/skills": {
+  "archived": false,
+  "fullName": "remotion-dev/skills",
+  "stars": 10296
+ },
+ "run-llama/llama_index": {
+  "archived": false,
+  "fullName": "run-llama/llama_index",
+  "stars": 53394
+ },
+ "screenpipe/screenpipe": {
+  "archived": false,
+  "fullName": "screenpipe/screenpipe",
+  "stars": 22866
+ },
+ "sgl-project/sglang": {
+  "archived": false,
+  "fullName": "sgl-project/sglang",
+  "stars": 40229
+ },
+ "simonw/llm": {
+  "archived": false,
+  "fullName": "simonw/llm",
+  "stars": 12991
+ },
+ "siteboon/claudecodeui": {
+  "archived": false,
+  "fullName": "siteboon/claudecodeui",
+  "stars": 15145
+ },
+ "supabase/mcp": {
+  "archived": false,
+  "fullName": "supabase/mcp",
+  "stars": 3074
+ },
+ "tadata-org/fastapi_mcp": {
+  "archived": false,
+  "fullName": "tadata-org/fastapi_mcp",
+  "stars": 12037
+ },
+ "trycua/cua": {
+  "archived": false,
+  "fullName": "trycua/cua",
+  "stars": 37151
+ },
+ "upstash/context7": {
+  "archived": false,
+  "fullName": "upstash/context7",
+  "stars": 66984
+ },
+ "vercel-labs/agent-skills": {
+  "archived": false,
+  "fullName": "vercel-labs/agent-skills",
+  "stars": 36393
+ },
+ "vibrantlabsai/ragas": {
+  "archived": false,
+  "fullName": "vibrantlabsai/ragas",
+  "stars": 16700
+ },
+ "vllm-project/vllm": {
+  "archived": false,
+  "fullName": "vllm-project/vllm",
+  "stars": 99645
+ },
+ "windmill-labs/windmill": {
+  "archived": false,
+  "fullName": "windmill-labs/windmill",
+  "stars": 19270
+ },
+ "wonderwhy-er/DesktopCommanderMCP": {
+  "archived": false,
+  "fullName": "wonderwhy-er/DesktopCommanderMCP",
+  "stars": 10698
+ },
+ "zed-industries/zed": {
+  "archived": false,
+  "fullName": "zed-industries/zed",
+  "stars": 97660
+ }
+}

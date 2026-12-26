@@ -1,0 +1,2116 @@
+{
+ "futurepedia": {
+  "img": "assets/shots/futurepedia.webp",
+  "imgSmall": "assets/shots/futurepedia.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-429"
+ },
+ "theresanaiforthat": {
+  "img": "assets/covers/theresanaiforthat.svg",
+  "imgSmall": "assets/covers/theresanaiforthat.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "toolify": {
+  "img": "assets/covers/toolify.svg",
+  "imgSmall": "assets/covers/toolify.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "topai": {
+  "img": "assets/shots/topai.webp",
+  "imgSmall": "assets/shots/topai.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://topai.tools/"
+ },
+ "futuretools": {
+  "img": "assets/shots/futuretools.webp",
+  "imgSmall": "assets/shots/futuretools.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://futuretools.io/"
+ },
+ "ai-bot": {
+  "img": "assets/shots/ai-bot.webp",
+  "imgSmall": "assets/shots/ai-bot.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-432"
+ },
+ "aihub": {
+  "img": "assets/shots/aihub.webp",
+  "imgSmall": "assets/shots/aihub.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-433"
+ },
+ "uisdc-ai": {
+  "img": "assets/shots/uisdc-ai.webp",
+  "imgSmall": "assets/shots/uisdc-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-434"
+ },
+ "producthunt": {
+  "img": "assets/covers/producthunt.svg",
+  "imgSmall": "assets/covers/producthunt.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "insidr": {
+  "img": "assets/shots/insidr.webp",
+  "imgSmall": "assets/shots/insidr.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.insidr.ai/"
+ },
+ "aiapps": {
+  "img": "assets/shots/aiapps.webp",
+  "imgSmall": "assets/shots/aiapps.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.aiapps.com/"
+ },
+ "github-trending": {
+  "img": "assets/covers/github-trending.svg",
+  "imgSmall": "assets/covers/github-trending.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "bens-bites": {
+  "img": "assets/shots/bens-bites.webp",
+  "imgSmall": "assets/shots/bens-bites.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.bensbites.com/"
+ },
+ "tldr-ai": {
+  "img": "assets/shots/tldr-ai.webp",
+  "imgSmall": "assets/shots/tldr-ai.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://tldr.tech/tldr-share.jpg"
+ },
+ "the-rundown": {
+  "img": "assets/shots/the-rundown.webp",
+  "imgSmall": "assets/shots/the-rundown.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.therundown.ai/"
+ },
+ "superhuman-ai": {
+  "img": "assets/shots/superhuman-ai.webp",
+  "imgSmall": "assets/shots/superhuman-ai.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.superhuman.ai/"
+ },
+ "latent-space-news": {
+  "img": "assets/shots/latent-space-news.webp",
+  "imgSmall": "assets/shots/latent-space-news.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://latent.space/news/"
+ },
+ "import-ai": {
+  "img": "assets/shots/import-ai.webp",
+  "imgSmall": "assets/shots/import-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-415"
+ },
+ "the-batch": {
+  "img": "assets/shots/the-batch.webp",
+  "imgSmall": "assets/shots/the-batch.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-414"
+ },
+ "latent-space": {
+  "img": "assets/shots/latent-space.webp",
+  "imgSmall": "assets/shots/latent-space.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-416"
+ },
+ "waytoagi": {
+  "img": "assets/shots/waytoagi.webp",
+  "imgSmall": "assets/shots/waytoagi.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.waytoagi.com/"
+ },
+ "jiqizhixin": {
+  "img": "assets/shots/jiqizhixin.webp",
+  "imgSmall": "assets/shots/jiqizhixin.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-422"
+ },
+ "qbitai": {
+  "img": "assets/shots/qbitai.webp",
+  "imgSmall": "assets/shots/qbitai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-423"
+ },
+ "hacker-news": {
+  "img": "assets/shots/hacker-news.webp",
+  "imgSmall": "assets/shots/hacker-news.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-424"
+ },
+ "openai": {
+  "img": "assets/shots/openai.webp",
+  "imgSmall": "assets/shots/openai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-336"
+ },
+ "anthropic": {
+  "img": "assets/shots/anthropic.webp",
+  "imgSmall": "assets/shots/anthropic.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-337"
+ },
+ "google-deepmind": {
+  "img": "assets/shots/google-deepmind.webp",
+  "imgSmall": "assets/shots/google-deepmind.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-384"
+ },
+ "xai": {
+  "img": "assets/shots/xai.webp",
+  "imgSmall": "assets/shots/xai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-343"
+ },
+ "meta-llama": {
+  "img": "assets/covers/meta-llama.svg",
+  "imgSmall": "assets/covers/meta-llama.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "mistral-ai": {
+  "img": "assets/shots/mistral-ai.webp",
+  "imgSmall": "assets/shots/mistral-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-342"
+ },
+ "nvidia-nim": {
+  "img": "assets/shots/nvidia-nim.webp",
+  "imgSmall": "assets/shots/nvidia-nim.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://build.nvidia.com/"
+ },
+ "cohere": {
+  "img": "assets/shots/cohere.webp",
+  "imgSmall": "assets/shots/cohere.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-344"
+ },
+ "deepseek-platform": {
+  "img": "assets/shots/deepseek-platform.webp",
+  "imgSmall": "assets/shots/deepseek-platform.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-354"
+ },
+ "qwen": {
+  "img": "assets/shots/qwen.webp",
+  "imgSmall": "assets/shots/qwen.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://qwen.ai/home"
+ },
+ "kimi-platform": {
+  "img": "assets/shots/kimi-platform.webp",
+  "imgSmall": "assets/shots/kimi-platform.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-352"
+ },
+ "zhipu-bigmodel": {
+  "img": "assets/shots/zhipu-bigmodel.webp",
+  "imgSmall": "assets/shots/zhipu-bigmodel.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-351"
+ },
+ "minimax-platform": {
+  "img": "assets/shots/minimax-platform.webp",
+  "imgSmall": "assets/shots/minimax-platform.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-353"
+ },
+ "tencent-hunyuan": {
+  "img": "assets/shots/tencent-hunyuan.webp",
+  "imgSmall": "assets/shots/tencent-hunyuan.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-022"
+ },
+ "volcano-ark": {
+  "img": "assets/shots/volcano-ark.webp",
+  "imgSmall": "assets/shots/volcano-ark.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-348"
+ },
+ "aliyun-bailian": {
+  "img": "assets/shots/aliyun-bailian.webp",
+  "imgSmall": "assets/shots/aliyun-bailian.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-347"
+ },
+ "chatgpt": {
+  "img": "assets/shots/chatgpt.webp",
+  "imgSmall": "assets/shots/chatgpt.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-001"
+ },
+ "claude": {
+  "img": "assets/shots/claude.webp",
+  "imgSmall": "assets/shots/claude.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-002"
+ },
+ "gemini": {
+  "img": "assets/shots/gemini.webp",
+  "imgSmall": "assets/shots/gemini.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-003"
+ },
+ "grok": {
+  "img": "assets/shots/grok.webp",
+  "imgSmall": "assets/shots/grok.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-004"
+ },
+ "deepseek": {
+  "img": "assets/shots/deepseek.webp",
+  "imgSmall": "assets/shots/deepseek.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-009"
+ },
+ "kimi": {
+  "img": "assets/shots/kimi.webp",
+  "imgSmall": "assets/shots/kimi.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-010"
+ },
+ "doubao": {
+  "img": "assets/shots/doubao.webp",
+  "imgSmall": "assets/shots/doubao.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-011"
+ },
+ "qianwen": {
+  "img": "assets/shots/qianwen.webp",
+  "imgSmall": "assets/shots/qianwen.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-012"
+ },
+ "yuanbao": {
+  "img": "assets/shots/yuanbao.webp",
+  "imgSmall": "assets/shots/yuanbao.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-017"
+ },
+ "wenxin": {
+  "img": "assets/shots/wenxin.webp",
+  "imgSmall": "assets/shots/wenxin.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://wenxin.baidu.com/"
+ },
+ "microsoft-copilot": {
+  "img": "assets/shots/microsoft-copilot.webp",
+  "imgSmall": "assets/shots/microsoft-copilot.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-006"
+ },
+ "huggingface": {
+  "img": "assets/shots/huggingface.webp",
+  "imgSmall": "assets/shots/huggingface.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-357"
+ },
+ "modelscope": {
+  "img": "assets/shots/modelscope.webp",
+  "imgSmall": "assets/shots/modelscope.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-358"
+ },
+ "openrouter": {
+  "img": "assets/shots/openrouter.webp",
+  "imgSmall": "assets/shots/openrouter.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-377"
+ },
+ "replicate": {
+  "img": "assets/shots/replicate.webp",
+  "imgSmall": "assets/shots/replicate.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-360"
+ },
+ "fal": {
+  "img": "assets/shots/fal.webp",
+  "imgSmall": "assets/shots/fal.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-367"
+ },
+ "together-ai": {
+  "img": "assets/shots/together-ai.webp",
+  "imgSmall": "assets/shots/together-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-361"
+ },
+ "fireworks-ai": {
+  "img": "assets/shots/fireworks-ai.webp",
+  "imgSmall": "assets/shots/fireworks-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-362"
+ },
+ "groq": {
+  "img": "assets/shots/groq.webp",
+  "imgSmall": "assets/shots/groq.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-363"
+ },
+ "cerebras": {
+  "img": "assets/shots/cerebras.webp",
+  "imgSmall": "assets/shots/cerebras.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-364"
+ },
+ "siliconflow": {
+  "img": "assets/shots/siliconflow.webp",
+  "imgSmall": "assets/shots/siliconflow.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-374"
+ },
+ "google-ai-studio": {
+  "img": "assets/shots/google-ai-studio.webp",
+  "imgSmall": "assets/shots/google-ai-studio.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-338"
+ },
+ "microsoft-foundry": {
+  "img": "assets/covers/microsoft-foundry.svg",
+  "imgSmall": "assets/covers/microsoft-foundry.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "amazon-bedrock": {
+  "img": "assets/shots/amazon-bedrock.webp",
+  "imgSmall": "assets/shots/amazon-bedrock.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-341"
+ },
+ "skills-sh": {
+  "img": "assets/shots/skills-sh.webp",
+  "imgSmall": "assets/shots/skills-sh.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.skills.sh/"
+ },
+ "skillsmp": {
+  "img": "assets/covers/skillsmp.svg",
+  "imgSmall": "assets/covers/skillsmp.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "clawhub": {
+  "img": "assets/shots/clawhub.webp",
+  "imgSmall": "assets/shots/clawhub.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://clawhub.ai/"
+ },
+ "skillhub-cn": {
+  "img": "assets/shots/skillhub-cn.webp",
+  "imgSmall": "assets/shots/skillhub-cn.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://skillhub.cn/"
+ },
+ "skills-cn": {
+  "img": "assets/covers/skills-cn.svg",
+  "imgSmall": "assets/covers/skills-cn.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "skillscatalog": {
+  "img": "assets/shots/skillscatalog.webp",
+  "imgSmall": "assets/shots/skillscatalog.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://skillscatalog.ai/"
+ },
+ "agent-skills-md": {
+  "img": "assets/shots/agent-skills-md.webp",
+  "imgSmall": "assets/shots/agent-skills-md.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://agent-skills.md/"
+ },
+ "lobehub-skills": {
+  "img": "assets/shots/lobehub-skills.webp",
+  "imgSmall": "assets/shots/lobehub-skills.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://lobehub.com/skills"
+ },
+ "hf-skills": {
+  "img": "assets/shots/hf-skills.webp",
+  "imgSmall": "assets/shots/hf-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/huggingface/skills"
+ },
+ "anthropic-skills": {
+  "img": "assets/shots/anthropic-skills.webp",
+  "imgSmall": "assets/shots/anthropic-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-795"
+ },
+ "openai-skills": {
+  "img": "assets/shots/openai-skills.webp",
+  "imgSmall": "assets/shots/openai-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/openai/skills"
+ },
+ "vercel-agent-skills": {
+  "img": "assets/shots/vercel-agent-skills.webp",
+  "imgSmall": "assets/shots/vercel-agent-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/vercel-labs/agent-skills"
+ },
+ "remotion-skills": {
+  "img": "assets/shots/remotion-skills.webp",
+  "imgSmall": "assets/shots/remotion-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/remotion-dev/skills"
+ },
+ "claude-plugins-official": {
+  "img": "assets/shots/claude-plugins-official.webp",
+  "imgSmall": "assets/shots/claude-plugins-official.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-538"
+ },
+ "mattpocock-skills": {
+  "img": "assets/shots/mattpocock-skills.webp",
+  "imgSmall": "assets/shots/mattpocock-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/mattpocock/skills"
+ },
+ "pstack": {
+  "img": "assets/shots/pstack.webp",
+  "imgSmall": "assets/shots/pstack.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/backnotprop/pstack"
+ },
+ "superpowers": {
+  "img": "assets/shots/superpowers.webp",
+  "imgSmall": "assets/shots/superpowers.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-476"
+ },
+ "spec-kit": {
+  "img": "assets/shots/spec-kit.webp",
+  "imgSmall": "assets/shots/spec-kit.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-691"
+ },
+ "openspec": {
+  "img": "assets/shots/openspec.webp",
+  "imgSmall": "assets/shots/openspec.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-698"
+ },
+ "bmad-method": {
+  "img": "assets/shots/bmad-method.webp",
+  "imgSmall": "assets/shots/bmad-method.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-701"
+ },
+ "gstack": {
+  "img": "assets/shots/gstack.webp",
+  "imgSmall": "assets/shots/gstack.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-692"
+ },
+ "ui-ux-pro-max": {
+  "img": "assets/shots/ui-ux-pro-max.webp",
+  "imgSmall": "assets/shots/ui-ux-pro-max.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-690"
+ },
+ "impeccable": {
+  "img": "assets/shots/impeccable.webp",
+  "imgSmall": "assets/shots/impeccable.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-694"
+ },
+ "taste-skill": {
+  "img": "assets/shots/taste-skill.webp",
+  "imgSmall": "assets/shots/taste-skill.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/Leonxlnx/taste-skill"
+ },
+ "emil-skills": {
+  "img": "assets/shots/emil-skills.webp",
+  "imgSmall": "assets/shots/emil-skills.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/emilkowalski/skills"
+ },
+ "hyperframes": {
+  "img": "assets/shots/hyperframes.webp",
+  "imgSmall": "assets/shots/hyperframes.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-627"
+ },
+ "agentskills-io": {
+  "img": "assets/shots/agentskills-io.webp",
+  "imgSmall": "assets/shots/agentskills-io.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://agentskills.io/home"
+ },
+ "claude-skills-docs": {
+  "img": "assets/shots/claude-skills-docs.webp",
+  "imgSmall": "assets/shots/claude-skills-docs.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview"
+ },
+ "prompts-chat": {
+  "img": "assets/shots/prompts-chat.webp",
+  "imgSmall": "assets/shots/prompts-chat.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-546"
+ },
+ "promptingguide": {
+  "img": "assets/shots/promptingguide.webp",
+  "imgSmall": "assets/shots/promptingguide.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-411"
+ },
+ "learnprompting": {
+  "img": "assets/shots/learnprompting.webp",
+  "imgSmall": "assets/shots/learnprompting.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-412"
+ },
+ "n8n": {
+  "img": "assets/shots/n8n.webp",
+  "imgSmall": "assets/shots/n8n.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-237"
+ },
+ "langflow": {
+  "img": "assets/shots/langflow.webp",
+  "imgSmall": "assets/shots/langflow.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.langflow.org/"
+ },
+ "make": {
+  "img": "assets/shots/make.webp",
+  "imgSmall": "assets/shots/make.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-238"
+ },
+ "zapier": {
+  "img": "assets/shots/zapier.webp",
+  "imgSmall": "assets/shots/zapier.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-236"
+ },
+ "dify": {
+  "img": "assets/shots/dify.webp",
+  "imgSmall": "assets/shots/dify.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-234"
+ },
+ "coze": {
+  "img": "assets/shots/coze.webp",
+  "imgSmall": "assets/shots/coze.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-233"
+ },
+ "gumloop": {
+  "img": "assets/shots/gumloop.webp",
+  "imgSmall": "assets/shots/gumloop.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-230"
+ },
+ "lindy": {
+  "img": "assets/shots/lindy.webp",
+  "imgSmall": "assets/shots/lindy.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-224"
+ },
+ "relevance-ai": {
+  "img": "assets/shots/relevance-ai.webp",
+  "imgSmall": "assets/shots/relevance-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-225"
+ },
+ "mindstudio": {
+  "img": "assets/shots/mindstudio.webp",
+  "imgSmall": "assets/shots/mindstudio.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-226"
+ },
+ "voiceflow": {
+  "img": "assets/shots/voiceflow.webp",
+  "imgSmall": "assets/shots/voiceflow.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-228"
+ },
+ "botpress": {
+  "img": "assets/shots/botpress.webp",
+  "imgSmall": "assets/shots/botpress.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-229"
+ },
+ "sim": {
+  "img": "assets/shots/sim.webp",
+  "imgSmall": "assets/shots/sim.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.sim.ai/"
+ },
+ "google-opal": {
+  "img": "assets/shots/google-opal.webp",
+  "imgSmall": "assets/shots/google-opal.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://developers.google.com/opal/faq"
+ },
+ "coze-studio": {
+  "img": "assets/shots/coze-studio.webp",
+  "imgSmall": "assets/shots/coze-studio.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-500"
+ },
+ "activepieces": {
+  "img": "assets/shots/activepieces.webp",
+  "imgSmall": "assets/shots/activepieces.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.activepieces.com/"
+ },
+ "windmill": {
+  "img": "assets/shots/windmill.webp",
+  "imgSmall": "assets/shots/windmill.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.windmill.dev/"
+ },
+ "trigger-dev": {
+  "img": "assets/shots/trigger-dev.webp",
+  "imgSmall": "assets/shots/trigger-dev.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://trigger.dev/"
+ },
+ "kestra": {
+  "img": "assets/shots/kestra.webp",
+  "imgSmall": "assets/shots/kestra.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://kestra.io/"
+ },
+ "temporal": {
+  "img": "assets/shots/temporal.webp",
+  "imgSmall": "assets/shots/temporal.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://temporal.io/"
+ },
+ "prefect": {
+  "img": "assets/shots/prefect.webp",
+  "imgSmall": "assets/shots/prefect.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.prefect.io/"
+ },
+ "airflow": {
+  "img": "assets/shots/airflow.webp",
+  "imgSmall": "assets/shots/airflow.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://airflow.apache.org/"
+ },
+ "node-red": {
+  "img": "assets/shots/node-red.webp",
+  "imgSmall": "assets/shots/node-red.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://nodered.org/"
+ },
+ "pipedream": {
+  "img": "assets/shots/pipedream.webp",
+  "imgSmall": "assets/shots/pipedream.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://pipedream.com/"
+ },
+ "stackai": {
+  "img": "assets/shots/stackai.webp",
+  "imgSmall": "assets/shots/stackai.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.stackai.com/"
+ },
+ "workato": {
+  "img": "assets/shots/workato.webp",
+  "imgSmall": "assets/shots/workato.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.workato.com/"
+ },
+ "bardeen": {
+  "img": "assets/shots/bardeen.webp",
+  "imgSmall": "assets/shots/bardeen.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.bardeen.ai/"
+ },
+ "power-automate": {
+  "img": "assets/shots/power-automate.webp",
+  "imgSmall": "assets/shots/power-automate.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.microsoft.com/en-us/power-platform/products/power-automate"
+ },
+ "yingdao": {
+  "img": "assets/shots/yingdao.webp",
+  "imgSmall": "assets/shots/yingdao.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-239"
+ },
+ "mcp-official": {
+  "img": "assets/shots/mcp-official.webp",
+  "imgSmall": "assets/shots/mcp-official.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+ },
+ "mcp-registry": {
+  "img": "assets/shots/mcp-registry.webp",
+  "imgSmall": "assets/shots/mcp-registry.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://registry.modelcontextprotocol.io/"
+ },
+ "mcp-servers-official": {
+  "img": "assets/shots/mcp-servers-official.webp",
+  "imgSmall": "assets/shots/mcp-servers-official.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-531"
+ },
+ "mcp-inspector": {
+  "img": "assets/shots/mcp-inspector.webp",
+  "imgSmall": "assets/shots/mcp-inspector.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/modelcontextprotocol/inspector"
+ },
+ "glama-mcp": {
+  "img": "assets/shots/glama-mcp.webp",
+  "imgSmall": "assets/shots/glama-mcp.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://glama.ai/mcp/servers"
+ },
+ "pulsemcp": {
+  "img": "assets/shots/pulsemcp.webp",
+  "imgSmall": "assets/shots/pulsemcp.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.pulsemcp.com/"
+ },
+ "mcp-so": {
+  "img": "assets/shots/mcp-so.webp",
+  "imgSmall": "assets/shots/mcp-so.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://mcp.so/"
+ },
+ "smithery": {
+  "img": "assets/shots/smithery.webp",
+  "imgSmall": "assets/shots/smithery.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.smithery.ai/"
+ },
+ "github-mcp-registry": {
+  "img": "assets/covers/github-mcp-registry.svg",
+  "imgSmall": "assets/covers/github-mcp-registry.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "docker-mcp-catalog": {
+  "img": "assets/shots/docker-mcp-catalog.webp",
+  "imgSmall": "assets/shots/docker-mcp-catalog.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://hub.docker.com/mcp"
+ },
+ "mcpmarket": {
+  "img": "assets/shots/mcpmarket.webp",
+  "imgSmall": "assets/shots/mcpmarket.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://mcpmarket.com/"
+ },
+ "awesome-mcp-servers": {
+  "img": "assets/shots/awesome-mcp-servers.webp",
+  "imgSmall": "assets/shots/awesome-mcp-servers.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-530"
+ },
+ "github-mcp-server": {
+  "img": "assets/shots/github-mcp-server.webp",
+  "imgSmall": "assets/shots/github-mcp-server.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-541"
+ },
+ "playwright-mcp": {
+  "img": "assets/shots/playwright-mcp.webp",
+  "imgSmall": "assets/shots/playwright-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-518"
+ },
+ "chrome-devtools-mcp": {
+  "img": "assets/shots/chrome-devtools-mcp.webp",
+  "imgSmall": "assets/shots/chrome-devtools-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-536"
+ },
+ "context7": {
+  "img": "assets/shots/context7.webp",
+  "imgSmall": "assets/shots/context7.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-535"
+ },
+ "figma-context-mcp": {
+  "img": "assets/shots/figma-context-mcp.webp",
+  "imgSmall": "assets/shots/figma-context-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-543"
+ },
+ "serena": {
+  "img": "assets/shots/serena.webp",
+  "imgSmall": "assets/shots/serena.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-542"
+ },
+ "desktop-commander": {
+  "img": "assets/shots/desktop-commander.webp",
+  "imgSmall": "assets/shots/desktop-commander.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-544"
+ },
+ "firecrawl-mcp": {
+  "img": "assets/shots/firecrawl-mcp.webp",
+  "imgSmall": "assets/shots/firecrawl-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/firecrawl/firecrawl-mcp-server"
+ },
+ "supabase-mcp": {
+  "img": "assets/shots/supabase-mcp.webp",
+  "imgSmall": "assets/shots/supabase-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/supabase/mcp"
+ },
+ "notion-mcp": {
+  "img": "assets/shots/notion-mcp.webp",
+  "imgSmall": "assets/shots/notion-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/makenotion/notion-mcp-server"
+ },
+ "cloudflare-mcp": {
+  "img": "assets/shots/cloudflare-mcp.webp",
+  "imgSmall": "assets/shots/cloudflare-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/cloudflare/mcp-server-cloudflare"
+ },
+ "sentry-mcp": {
+  "img": "assets/shots/sentry-mcp.webp",
+  "imgSmall": "assets/shots/sentry-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/getsentry/toolkit"
+ },
+ "blender-mcp": {
+  "img": "assets/shots/blender-mcp.webp",
+  "imgSmall": "assets/shots/blender-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-540"
+ },
+ "exa-mcp": {
+  "img": "assets/shots/exa-mcp.webp",
+  "imgSmall": "assets/shots/exa-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/exa-labs/exa-mcp-server"
+ },
+ "mcp-typescript-sdk": {
+  "img": "assets/shots/mcp-typescript-sdk.webp",
+  "imgSmall": "assets/shots/mcp-typescript-sdk.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/modelcontextprotocol/typescript-sdk"
+ },
+ "mcp-python-sdk": {
+  "img": "assets/shots/mcp-python-sdk.webp",
+  "imgSmall": "assets/shots/mcp-python-sdk.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/modelcontextprotocol/python-sdk"
+ },
+ "mcp-go-sdk": {
+  "img": "assets/shots/mcp-go-sdk.webp",
+  "imgSmall": "assets/shots/mcp-go-sdk.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/modelcontextprotocol/go-sdk"
+ },
+ "fastmcp": {
+  "img": "assets/shots/fastmcp.webp",
+  "imgSmall": "assets/shots/fastmcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/PrefectHQ/fastmcp"
+ },
+ "mcp-use": {
+  "img": "assets/shots/mcp-use.webp",
+  "imgSmall": "assets/shots/mcp-use.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/mcp-use/mcp-use"
+ },
+ "fastapi-mcp": {
+  "img": "assets/shots/fastapi-mcp.webp",
+  "imgSmall": "assets/shots/fastapi-mcp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/tadata-org/fastapi_mcp"
+ },
+ "mcp-agent": {
+  "img": "assets/shots/mcp-agent.webp",
+  "imgSmall": "assets/shots/mcp-agent.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/lastmile-ai/mcp-agent"
+ },
+ "mcpo": {
+  "img": "assets/shots/mcpo.webp",
+  "imgSmall": "assets/shots/mcpo.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/open-webui/mcpo"
+ },
+ "claude-code": {
+  "img": "assets/shots/claude-code.webp",
+  "imgSmall": "assets/shots/claude-code.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://claude.com/product/claude-code"
+ },
+ "openai-codex": {
+  "img": "assets/shots/openai-codex.webp",
+  "imgSmall": "assets/shots/openai-codex.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://openai.com/codex/"
+ },
+ "opencode": {
+  "img": "assets/shots/opencode.webp",
+  "imgSmall": "assets/shots/opencode.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://opencode.ai/"
+ },
+ "google-antigravity": {
+  "img": "assets/shots/google-antigravity.webp",
+  "imgSmall": "assets/shots/google-antigravity.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://antigravity.google/"
+ },
+ "gemini-cli": {
+  "img": "assets/shots/gemini-cli.webp",
+  "imgSmall": "assets/shots/gemini-cli.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-484"
+ },
+ "cursor-cli": {
+  "img": "assets/shots/cursor-cli.webp",
+  "imgSmall": "assets/shots/cursor-cli.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://cursor.com/cli"
+ },
+ "crush": {
+  "img": "assets/shots/crush.webp",
+  "imgSmall": "assets/shots/crush.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-703"
+ },
+ "qwen-code": {
+  "img": "assets/shots/qwen-code.webp",
+  "imgSmall": "assets/shots/qwen-code.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-702"
+ },
+ "kimi-code": {
+  "img": "assets/shots/kimi-code.webp",
+  "imgSmall": "assets/shots/kimi-code.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/MoonshotAI/kimi-code"
+ },
+ "mistral-vibe": {
+  "img": "assets/shots/mistral-vibe.webp",
+  "imgSmall": "assets/shots/mistral-vibe.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/mistralai/mistral-vibe"
+ },
+ "iflow-cli": {
+  "img": "assets/shots/iflow-cli.webp",
+  "imgSmall": "assets/shots/iflow-cli.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/iflow-ai/iflow-cli"
+ },
+ "aider": {
+  "img": "assets/shots/aider.webp",
+  "imgSmall": "assets/shots/aider.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-201"
+ },
+ "copilot-cli": {
+  "img": "assets/shots/copilot-cli.webp",
+  "imgSmall": "assets/shots/copilot-cli.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/github/copilot-cli"
+ },
+ "cursor": {
+  "img": "assets/shots/cursor.webp",
+  "imgSmall": "assets/shots/cursor.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-193"
+ },
+ "zed": {
+  "img": "assets/shots/zed.webp",
+  "imgSmall": "assets/shots/zed.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-195"
+ },
+ "warp": {
+  "img": "assets/shots/warp.webp",
+  "imgSmall": "assets/shots/warp.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-196"
+ },
+ "trae": {
+  "img": "assets/shots/trae.webp",
+  "imgSmall": "assets/shots/trae.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-203"
+ },
+ "kiro": {
+  "img": "assets/shots/kiro.webp",
+  "imgSmall": "assets/shots/kiro.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://kiro.dev/"
+ },
+ "cline": {
+  "img": "assets/shots/cline.webp",
+  "imgSmall": "assets/shots/cline.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-199"
+ },
+ "kilo": {
+  "img": "assets/shots/kilo.webp",
+  "imgSmall": "assets/shots/kilo.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://kilo.ai/"
+ },
+ "continue": {
+  "img": "assets/shots/continue.webp",
+  "imgSmall": "assets/shots/continue.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-200"
+ },
+ "amp": {
+  "img": "assets/shots/amp.webp",
+  "imgSmall": "assets/shots/amp.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://ampcode.com/"
+ },
+ "devin": {
+  "img": "assets/shots/devin.webp",
+  "imgSmall": "assets/shots/devin.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-223"
+ },
+ "jules": {
+  "img": "assets/shots/jules.webp",
+  "imgSmall": "assets/shots/jules.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://jules.google/og-image.png"
+ },
+ "factory": {
+  "img": "assets/shots/factory.webp",
+  "imgSmall": "assets/shots/factory.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://factory.com/"
+ },
+ "roomote": {
+  "img": "assets/shots/roomote.webp",
+  "imgSmall": "assets/shots/roomote.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://roomote.dev/"
+ },
+ "openhands": {
+  "img": "assets/shots/openhands.webp",
+  "imgSmall": "assets/shots/openhands.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.openhands.dev/"
+ },
+ "plandex": {
+  "img": "assets/shots/plandex.webp",
+  "imgSmall": "assets/shots/plandex.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-714"
+ },
+ "cc-switch": {
+  "img": "assets/shots/cc-switch.webp",
+  "imgSmall": "assets/shots/cc-switch.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://ccswitch.io/zh/"
+ },
+ "opencodex": {
+  "img": "assets/shots/opencodex.webp",
+  "imgSmall": "assets/shots/opencodex.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://opencodex.me/"
+ },
+ "vibe-kanban": {
+  "img": "assets/shots/vibe-kanban.webp",
+  "imgSmall": "assets/shots/vibe-kanban.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-704"
+ },
+ "cloudcli": {
+  "img": "assets/shots/cloudcli.webp",
+  "imgSmall": "assets/shots/cloudcli.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://cloudcli.ai/"
+ },
+ "ccusage": {
+  "img": "assets/shots/ccusage.webp",
+  "imgSmall": "assets/shots/ccusage.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "https://github.com/ccusage/ccusage"
+ },
+ "simonw-llm": {
+  "img": "assets/shots/simonw-llm.webp",
+  "imgSmall": "assets/shots/simonw-llm.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-466"
+ },
+ "deepseek-harness": {
+  "img": "assets/shots/deepseek-harness.webp",
+  "imgSmall": "assets/shots/deepseek-harness.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.deepseek.com/en/harness/"
+ },
+ "openclaw": {
+  "img": "assets/shots/openclaw.webp",
+  "imgSmall": "assets/shots/openclaw.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://openclaw.ai/"
+ },
+ "hermes-agent": {
+  "img": "assets/shots/hermes-agent.webp",
+  "imgSmall": "assets/shots/hermes-agent.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://hermesagent.com/"
+ },
+ "goose": {
+  "img": "assets/shots/goose.webp",
+  "imgSmall": "assets/shots/goose.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://goose-docs.ai/"
+ },
+ "open-interpreter": {
+  "img": "assets/shots/open-interpreter.webp",
+  "imgSmall": "assets/shots/open-interpreter.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.openinterpreter.com/"
+ },
+ "swe-agent": {
+  "img": "assets/shots/swe-agent.webp",
+  "imgSmall": "assets/shots/swe-agent.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-710"
+ },
+ "arena": {
+  "img": "assets/shots/arena.webp",
+  "imgSmall": "assets/shots/arena.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://indexable.arena.ai/routes/arena-preview--og-twitter--1200x630--v1.jpg"
+ },
+ "artificial-analysis": {
+  "img": "assets/shots/artificial-analysis.webp",
+  "imgSmall": "assets/shots/artificial-analysis.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-378"
+ },
+ "livebench": {
+  "img": "assets/shots/livebench.webp",
+  "imgSmall": "assets/shots/livebench.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-379"
+ },
+ "llm-stats": {
+  "img": "assets/shots/llm-stats.webp",
+  "imgSmall": "assets/shots/llm-stats.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://llm-stats.com/"
+ },
+ "whatmodel": {
+  "img": "assets/shots/whatmodel.webp",
+  "imgSmall": "assets/shots/whatmodel.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://whatmodel.sh/"
+ },
+ "eq-bench": {
+  "img": "assets/shots/eq-bench.webp",
+  "imgSmall": "assets/shots/eq-bench.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://eqbench.com/"
+ },
+ "swe-bench": {
+  "img": "assets/shots/swe-bench.webp",
+  "imgSmall": "assets/shots/swe-bench.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-381"
+ },
+ "terminal-bench": {
+  "img": "assets/shots/terminal-bench.webp",
+  "imgSmall": "assets/shots/terminal-bench.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.tbench.ai/"
+ },
+ "vals-ai": {
+  "img": "assets/shots/vals-ai.webp",
+  "imgSmall": "assets/shots/vals-ai.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.vals.ai/home"
+ },
+ "aider-leaderboards": {
+  "img": "assets/shots/aider-leaderboards.webp",
+  "imgSmall": "assets/shots/aider-leaderboards.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://aider.chat/docs/leaderboards/"
+ },
+ "arena-code": {
+  "img": "assets/shots/arena-code.webp",
+  "imgSmall": "assets/shots/arena-code.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://indexable.arena.ai/routes/arena-preview--og-twitter--1200x630--v1.jpg"
+ },
+ "scale-labs": {
+  "img": "assets/shots/scale-labs.webp",
+  "imgSmall": "assets/shots/scale-labs.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-380"
+ },
+ "swe-bench-pro": {
+  "img": "assets/shots/swe-bench-pro.webp",
+  "imgSmall": "assets/shots/swe-bench-pro.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-380"
+ },
+ "intelligence-ai": {
+  "img": "assets/shots/intelligence-ai.webp",
+  "imgSmall": "assets/shots/intelligence-ai.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://intelligence.ai/api/og"
+ },
+ "arena-video": {
+  "img": "assets/shots/arena-video.webp",
+  "imgSmall": "assets/shots/arena-video.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://indexable.arena.ai/routes/arena-preview--og-twitter--1200x630--v1.jpg"
+ },
+ "tts-arena": {
+  "img": "assets/shots/tts-arena.webp",
+  "imgSmall": "assets/shots/tts-arena.400.webp",
+  "imgType": "og",
+  "credit": "Hugging Face 官方预览图",
+  "source": "s-998"
+ },
+ "aicpb": {
+  "img": "assets/shots/aicpb.webp",
+  "imgSmall": "assets/shots/aicpb.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.aicpb.com/"
+ },
+ "opencompass": {
+  "img": "assets/shots/opencompass.webp",
+  "imgSmall": "assets/shots/opencompass.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-382"
+ },
+ "superclue": {
+  "img": "assets/shots/superclue.webp",
+  "imgSmall": "assets/shots/superclue.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-383"
+ },
+ "openrouter-rankings": {
+  "img": "assets/shots/openrouter-rankings.webp",
+  "imgSmall": "assets/shots/openrouter-rankings.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://openrouter.ai/rankings"
+ },
+ "hf-trending": {
+  "img": "assets/shots/hf-trending.webp",
+  "imgSmall": "assets/shots/hf-trending.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://huggingface.co/models?sort=trending"
+ },
+ "epoch-ai": {
+  "img": "assets/shots/epoch-ai.webp",
+  "imgSmall": "assets/shots/epoch-ai.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://epoch.ai/benchmarks"
+ },
+ "arc-prize": {
+  "img": "assets/shots/arc-prize.webp",
+  "imgSmall": "assets/shots/arc-prize.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://arcprize.org/"
+ },
+ "metr": {
+  "img": "assets/shots/metr.webp",
+  "imgSmall": "assets/shots/metr.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://metr.org/"
+ },
+ "midjourney": {
+  "img": "assets/covers/midjourney.svg",
+  "imgSmall": "assets/covers/midjourney.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "ideogram": {
+  "img": "assets/shots/ideogram.webp",
+  "imgSmall": "assets/shots/ideogram.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-059"
+ },
+ "recraft": {
+  "img": "assets/shots/recraft.webp",
+  "imgSmall": "assets/shots/recraft.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-075"
+ },
+ "krea": {
+  "img": "assets/shots/krea.webp",
+  "imgSmall": "assets/shots/krea.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-061"
+ },
+ "jimeng": {
+  "img": "assets/shots/jimeng.webp",
+  "imgSmall": "assets/shots/jimeng.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://jimeng.jianying.com/"
+ },
+ "liblib": {
+  "img": "assets/shots/liblib.webp",
+  "imgSmall": "assets/shots/liblib.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-068"
+ },
+ "black-forest-labs": {
+  "img": "assets/shots/black-forest-labs.webp",
+  "imgSmall": "assets/shots/black-forest-labs.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://bfl.ai/"
+ },
+ "comfyui": {
+  "img": "assets/shots/comfyui.webp",
+  "imgSmall": "assets/shots/comfyui.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://comfy.org/"
+ },
+ "runway": {
+  "img": "assets/shots/runway.webp",
+  "imgSmall": "assets/shots/runway.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-102"
+ },
+ "kling": {
+  "img": "assets/shots/kling.webp",
+  "imgSmall": "assets/shots/kling.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-107"
+ },
+ "hailuo": {
+  "img": "assets/shots/hailuo.webp",
+  "imgSmall": "assets/shots/hailuo.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-108"
+ },
+ "luma": {
+  "img": "assets/shots/luma.webp",
+  "imgSmall": "assets/shots/luma.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-100"
+ },
+ "sora": {
+  "img": "assets/covers/sora.svg",
+  "imgSmall": "assets/covers/sora.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "veo": {
+  "img": "assets/shots/veo.webp",
+  "imgSmall": "assets/shots/veo.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://deepmind.google/models/veo/"
+ },
+ "heygen": {
+  "img": "assets/shots/heygen.webp",
+  "imgSmall": "assets/shots/heygen.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-123"
+ },
+ "suno": {
+  "img": "assets/shots/suno.webp",
+  "imgSmall": "assets/shots/suno.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-140"
+ },
+ "elevenlabs": {
+  "img": "assets/shots/elevenlabs.webp",
+  "imgSmall": "assets/shots/elevenlabs.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-154"
+ },
+ "udio": {
+  "img": "assets/shots/udio.webp",
+  "imgSmall": "assets/shots/udio.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-141"
+ },
+ "hume-ai": {
+  "img": "assets/shots/hume-ai.webp",
+  "imgSmall": "assets/shots/hume-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-163"
+ },
+ "descript": {
+  "img": "assets/shots/descript.webp",
+  "imgSmall": "assets/shots/descript.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-112"
+ },
+ "perplexity": {
+  "img": "assets/covers/perplexity.svg",
+  "imgSmall": "assets/covers/perplexity.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "gemini-notebook": {
+  "img": "assets/shots/gemini-notebook.webp",
+  "imgSmall": "assets/shots/gemini-notebook.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-049"
+ },
+ "exa": {
+  "img": "assets/shots/exa.webp",
+  "imgSmall": "assets/shots/exa.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-030"
+ },
+ "tavily": {
+  "img": "assets/shots/tavily.webp",
+  "imgSmall": "assets/shots/tavily.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-035"
+ },
+ "elicit": {
+  "img": "assets/shots/elicit.webp",
+  "imgSmall": "assets/shots/elicit.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-323"
+ },
+ "consensus": {
+  "img": "assets/shots/consensus.webp",
+  "imgSmall": "assets/shots/consensus.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-324"
+ },
+ "alphaxiv": {
+  "img": "assets/shots/alphaxiv.webp",
+  "imgSmall": "assets/shots/alphaxiv.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-331"
+ },
+ "metaso": {
+  "img": "assets/shots/metaso.webp",
+  "imgSmall": "assets/shots/metaso.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-038"
+ },
+ "semantic-scholar": {
+  "img": "assets/shots/semantic-scholar.webp",
+  "imgSmall": "assets/shots/semantic-scholar.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-326"
+ },
+ "browser-use": {
+  "img": "assets/shots/browser-use.webp",
+  "imgSmall": "assets/shots/browser-use.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://browser-use.com/"
+ },
+ "browserbase": {
+  "img": "assets/shots/browserbase.webp",
+  "imgSmall": "assets/shots/browserbase.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.browserbase.com/"
+ },
+ "manus": {
+  "img": "assets/shots/manus.webp",
+  "imgSmall": "assets/shots/manus.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-024"
+ },
+ "skyvern": {
+  "img": "assets/shots/skyvern.webp",
+  "imgSmall": "assets/shots/skyvern.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.skyvern.com/"
+ },
+ "cua": {
+  "img": "assets/shots/cua.webp",
+  "imgSmall": "assets/shots/cua.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://cua.ai/"
+ },
+ "screenpipe": {
+  "img": "assets/shots/screenpipe.webp",
+  "imgSmall": "assets/shots/screenpipe.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://screenpipe.com/"
+ },
+ "v0": {
+  "img": "assets/shots/v0.webp",
+  "imgSmall": "assets/shots/v0.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-210"
+ },
+ "lovable": {
+  "img": "assets/covers/lovable.svg",
+  "imgSmall": "assets/covers/lovable.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "bolt": {
+  "img": "assets/shots/bolt.webp",
+  "imgSmall": "assets/shots/bolt.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-211"
+ },
+ "replit": {
+  "img": "assets/covers/replit.svg",
+  "imgSmall": "assets/covers/replit.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "google-stitch": {
+  "img": "assets/shots/google-stitch.webp",
+  "imgSmall": "assets/shots/google-stitch.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://app-companion-430619.appspot.com/static/og.png"
+ },
+ "base44": {
+  "img": "assets/shots/base44.webp",
+  "imgSmall": "assets/shots/base44.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-213"
+ },
+ "llamaindex": {
+  "img": "assets/shots/llamaindex.webp",
+  "imgSmall": "assets/shots/llamaindex.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.llamaindex.ai/"
+ },
+ "firecrawl": {
+  "img": "assets/shots/firecrawl.webp",
+  "imgSmall": "assets/shots/firecrawl.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-253"
+ },
+ "supabase": {
+  "img": "assets/shots/supabase.webp",
+  "imgSmall": "assets/shots/supabase.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-246"
+ },
+ "qdrant": {
+  "img": "assets/shots/qdrant.webp",
+  "imgSmall": "assets/shots/qdrant.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://qdrant.tech/"
+ },
+ "mineru": {
+  "img": "assets/shots/mineru.webp",
+  "imgSmall": "assets/shots/mineru.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://mineru.net/"
+ },
+ "jina-reader": {
+  "img": "assets/shots/jina-reader.webp",
+  "imgSmall": "assets/shots/jina-reader.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://jina.ai/reader/"
+ },
+ "langfuse": {
+  "img": "assets/shots/langfuse.webp",
+  "imgSmall": "assets/shots/langfuse.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-256"
+ },
+ "braintrust": {
+  "img": "assets/shots/braintrust.webp",
+  "imgSmall": "assets/shots/braintrust.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-251"
+ },
+ "promptfoo": {
+  "img": "assets/shots/promptfoo.webp",
+  "imgSmall": "assets/shots/promptfoo.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-254"
+ },
+ "ragas": {
+  "img": "assets/shots/ragas.webp",
+  "imgSmall": "assets/shots/ragas.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.ragas.io/"
+ },
+ "arize-phoenix": {
+  "img": "assets/shots/arize-phoenix.webp",
+  "imgSmall": "assets/shots/arize-phoenix.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://arize.com/phoenix/"
+ },
+ "langsmith": {
+  "img": "assets/covers/langsmith.svg",
+  "imgSmall": "assets/covers/langsmith.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "ollama": {
+  "img": "assets/shots/ollama.webp",
+  "imgSmall": "assets/shots/ollama.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://ollama.com/"
+ },
+ "lm-studio": {
+  "img": "assets/shots/lm-studio.webp",
+  "imgSmall": "assets/shots/lm-studio.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-052"
+ },
+ "vllm": {
+  "img": "assets/shots/vllm.webp",
+  "imgSmall": "assets/shots/vllm.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://vllm.ai/"
+ },
+ "llama-cpp": {
+  "img": "assets/shots/llama-cpp.webp",
+  "imgSmall": "assets/shots/llama-cpp.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-437"
+ },
+ "open-webui": {
+  "img": "assets/shots/open-webui.webp",
+  "imgSmall": "assets/shots/open-webui.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://openwebui.com/"
+ },
+ "sglang": {
+  "img": "assets/shots/sglang.webp",
+  "imgSmall": "assets/shots/sglang.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.sglang.io/"
+ },
+ "deeplearning-ai": {
+  "img": "assets/shots/deeplearning-ai.webp",
+  "imgSmall": "assets/shots/deeplearning-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-392"
+ },
+ "hf-learn": {
+  "img": "assets/shots/hf-learn.webp",
+  "imgSmall": "assets/shots/hf-learn.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-395"
+ },
+ "fast-ai": {
+  "img": "assets/shots/fast-ai.webp",
+  "imgSmall": "assets/shots/fast-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-394"
+ },
+ "kaggle": {
+  "img": "assets/shots/kaggle.webp",
+  "imgSmall": "assets/shots/kaggle.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.kaggle.com/"
+ },
+ "d2l": {
+  "img": "assets/shots/d2l.webp",
+  "imgSmall": "assets/shots/d2l.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-400"
+ },
+ "ai-agents-for-beginners": {
+  "img": "assets/shots/ai-agents-for-beginners.webp",
+  "imgSmall": "assets/shots/ai-agents-for-beginners.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-487"
+ },
+ "gamma": {
+  "img": "assets/covers/gamma.svg",
+  "imgSmall": "assets/covers/gamma.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "napkin-ai": {
+  "img": "assets/shots/napkin-ai.webp",
+  "imgSmall": "assets/shots/napkin-ai.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-286"
+ },
+ "granola": {
+  "img": "assets/shots/granola.webp",
+  "imgSmall": "assets/shots/granola.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.granola.ai/"
+ },
+ "wispr-flow": {
+  "img": "assets/shots/wispr-flow.webp",
+  "imgSmall": "assets/shots/wispr-flow.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://wisprflow.ai/"
+ },
+ "fathom": {
+  "img": "assets/shots/fathom.webp",
+  "imgSmall": "assets/shots/fathom.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-174"
+ },
+ "raycast": {
+  "img": "assets/shots/raycast.webp",
+  "imgSmall": "assets/shots/raycast.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.raycast.com/"
+ },
+ "xiaozhi-esp32": {
+  "img": "assets/shots/xiaozhi-esp32.webp",
+  "imgSmall": "assets/shots/xiaozhi-esp32.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-456"
+ },
+ "lerobot": {
+  "img": "assets/shots/lerobot.webp",
+  "imgSmall": "assets/shots/lerobot.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://huggingface.co/lerobot"
+ },
+ "figure-ai": {
+  "img": "assets/shots/figure-ai.webp",
+  "imgSmall": "assets/shots/figure-ai.400.webp",
+  "imgType": "og",
+  "credit": "官网社交预览图",
+  "source": "https://images.ctfassets.net/qx5k8y1u9drj/56I3mHKEdLZdrsONwOm3sc/63b1569bb855cc334c2dda67ce40ba4a/generic-page-image.jpeg"
+ },
+ "unitree": {
+  "img": "assets/shots/unitree.webp",
+  "imgSmall": "assets/shots/unitree.400.webp",
+  "imgType": "capture",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "https://www.unitree.com/"
+ },
+ "physical-intelligence": {
+  "img": "assets/covers/physical-intelligence.svg",
+  "imgSmall": "assets/covers/physical-intelligence.svg",
+  "imgType": "poster",
+  "credit": "AI ATLAS 原创封面",
+  "source": "generated"
+ },
+ "garak": {
+  "img": "assets/shots/garak.webp",
+  "imgSmall": "assets/shots/garak.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-784"
+ },
+ "pyrit": {
+  "img": "assets/shots/pyrit.webp",
+  "imgSmall": "assets/shots/pyrit.400.webp",
+  "imgType": "repo",
+  "credit": "GitHub 仓库卡片 · 官方社交预览",
+  "source": "g-791"
+ },
+ "gptzero": {
+  "img": "assets/shots/gptzero.webp",
+  "imgSmall": "assets/shots/gptzero.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-192"
+ },
+ "ai-or-not": {
+  "img": "assets/shots/ai-or-not.webp",
+  "imgSmall": "assets/shots/ai-or-not.400.webp",
+  "imgType": "screenshot",
+  "credit": "真实首页截图 · 2026.12 采集",
+  "source": "a-191"
+ }
+}

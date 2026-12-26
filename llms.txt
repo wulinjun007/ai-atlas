@@ -1,0 +1,74 @@
+# AI ATLAS · 全球 AI 精品图鉴
+
+> AI ATLAS 精选全球 302 个 AI 网站、模型、Skill、自动化工作流、MCP、CLI 与排行榜，每个条目都有真实截图、中文导语、亮点与使用建议。
+
+- 线上地址：https://wulinjun007.github.io/ai-atlas/
+- 数据文件：https://wulinjun007.github.io/ai-atlas/data/items.json
+- 更新日期：2026-12-27
+- 规模：302 个坐标 / 8 大星区 / 47 个子类 / 285 张截图或官方卡片
+
+## 星区
+
+### 01 · 导航与发现（NAVIGATE，24 个）
+先找到入口，再谈效率。从综合目录、中文导航到每日通讯，把全球 AI 的新工具与新动态装进你的信息流。
+子类：综合目录(5)、中文导航(3)、新品与趋势(4)、资讯与通讯(8)、资讯与社区(4)
+代表条目：[Futurepedia](https://www.futurepedia.io/) — 老牌 AI 工具目录，按场景与职业筛选数千款产品。；[There's An AI For That](https://theresanaiforthat.com/) — 用一句任务描述反向找工具，收录量极大、更新快。；[Toolify](https://www.toolify.ai/) — 带流量与增长数据的 AI 工具导航，适合看谁在真正起量。；[TopAI.tools](https://topai.tools/) — 页面清爽的英文 AI 工具目录，按用途与价格快速筛选。；[Futuretools](https://futuretools.io/) — Matt Wolfe 维护的 AI 工具库，附每周新工具通讯。；[AI 工具集](https://ai-bot.cn/) — 国内访问最顺手的 AI 工具与资讯聚合站之一。
+
+### 02 · 模型与实验室（MODELS，40 个）
+看清谁在造大脑，谁在卖水电。前沿实验室、国产力量、通用助手、模型社区与推理云，一张图看清大模型供给侧。
+子类：前沿实验室(8)、中国力量(8)、通用助手(11)、模型社区与枢纽(5)、推理与 API 云(8)
+代表条目：[OpenAI](https://openai.com/) — GPT 与 ChatGPT 背后的前沿实验室，模型、API 与消费级产品线最完整。；[Anthropic](https://www.anthropic.com/) — Claude 系列模型的开发公司，以长上下文、编程与安全研究见长。；[Google DeepMind](https://deepmind.google/) — Gemini、Veo、Genie 等模型的研究中枢，从科学计算到多模态生成全面布局。；[xAI](https://x.ai/) — Elon Musk 创立的前沿实验室，Grok 系列模型与 X 实时信息深度耦合。；[Meta Llama](https://dev.meta.ai/) — Meta 的 Llama 模型与开发者 API 入口，开放权重生态的重要推动者。；[Mistral AI](https://mistral.ai/) — 欧洲开源模型代表，Le Chat 助手与开放权重模型双线推进。
+
+### 03 · AI Skill（SKILLS，31 个）
+给智能体装上一套可复用的手艺。从技能市场、官方技能库到工程方法论与设计品味，让 Agent 按你的方式做事。
+子类：Skill 市场(8)、官方技能库(6)、方法论与工程(7)、设计与前端(5)、提示词与规范(5)
+代表条目：[skills.sh](https://www.skills.sh/) — Vercel 打造的 Agent Skills 目录与排行榜，用 npx skills 一条命令安装。；[SkillsMP](https://skillsmp.com/) — 聚合 GitHub 上 SKILL.md 的技能搜索引擎，覆盖量极大。；[ClawHub](https://clawhub.ai/) — OpenClaw 生态的原生技能与插件市场，支持版本化安装与扫描徽章。；[SkillHub](https://skillhub.cn/) — 专为中国用户优化的 AI Skills 社区，主打安全审核与本地化技能。；[Skills 中文站](https://www.cc-ai.cn/skills-cn/frontend/) — 中文 Agent Skills 排行榜与使用指南，按热度整理技能。；[SkillsCatalog.ai](https://skillscatalog.ai/) — 安全优先的技能注册表，用自动分级与检测规则筛技能。
+
+### 04 · 自动化工作流（WORKFLOWS，29 个）
+把重复的事交给画布和后台 Agent。从 n8n、Dify、Coze 到 Temporal 与开发者编排器，覆盖无代码到生产级工作流。
+子类：可视化编排(4)、AI Agent 工作流(10)、开源自动化(2)、开发者工作流(8)、企业自动化(5)
+代表条目：[n8n](https://n8n.io/) — 开源工作流自动化平台，400+ 集成与原生 AI Agent 节点，可自托管。；[Langflow](https://www.langflow.org/) — 拖拽式构建多智能体与 RAG 应用的开源可视化平台。；[Make](https://www.make.com/) — 可视化自动化老牌选手，数千应用连接与 AI 模块。；[Zapier](https://zapier.com/) — 应用连接器鼻祖，用 Zapier Agents 把 AI 接进数千款应用。；[Dify](https://dify.ai/) — 开源 LLM 应用开发平台，可视化编排 RAG、Agent 与工作流。；[扣子 Coze](https://www.coze.cn/) — 字节系 AI Agent 与工作流搭建平台，插件与发布渠道丰富。
+
+### 05 · MCP 生态（MCP，34 个）
+让模型真正接上工具和数据。官方规范、注册表与目录、高信号服务器、开发框架与调试工具，一次理清 MCP 全链路。
+子类：官方与规范(4)、注册表与目录(8)、官方与热门服务器(14)、开发框架与 SDK(8)
+代表条目：[Model Context Protocol](https://modelcontextprotocol.io/) — MCP 官方文档与规范入口：协议概念、客户端/服务器能力与最新版本说明。；[Official MCP Registry](https://registry.modelcontextprotocol.io/) — MCP 官方注册表：通过反向域名与发布者校验确认服务器身份。；[MCP 官方参考服务器](https://github.com/modelcontextprotocol/servers) — 官方维护的 MCP 参考服务器合集：Filesystem、Fetch、Git、Memory 等。；[MCP Inspector](https://github.com/modelcontextprotocol/inspector) — 官方可视化调试工具：测试 MCP 服务器的工具、资源与提示模板。；[Glama MCP](https://glama.ai/mcp/servers) — 规模最大的 MCP 目录之一，附带质量分、许可证评级与安全扫描。；[PulseMCP](https://www.pulsemcp.com/) — 编辑精选与数据驱动的 MCP 目录，标注官方服务器并发布行业月报。
+
+### 06 · CLI 与编程智能体（CLI & AGENTS，40 个）
+从终端到云端，把任务派给 Agent。终端智能体、AI IDE、云端异步 Agent、多模型增强工具与开源 Agent 框架的完整图谱。
+子类：终端智能体(13)、AI IDE 与工作台(9)、云端与异步 Agent(6)、多模型与增强工具(6)、开源 Agent 与框架(6)
+代表条目：[Claude Code](https://claude.com/product/claude-code) — Anthropic 官方编程智能体：终端、IDE、桌面与 Web 全形态，Skills、Plugins、MCP 与子代理齐全。；[OpenAI Codex](https://openai.com/codex/) — OpenAI 的编程智能体：开源 Codex CLI + 云端任务，覆盖规划、编码、重构与评审。；[OpenCode](https://opencode.ai/) — 开源 MIT 编程智能体：一个 TUI 连接 200+ 模型提供商，另有桌面端、IDE 与 SDK。；[Google Antigravity](https://antigravity.google/) — Google 的 Agent 优先开发平台：桌面应用、IDE、CLI 与 Python SDK 统一在 Antigravity 之下。；[Gemini CLI](https://github.com/google-gemini/gemini-cli) — Google 开源终端智能体，曾把 Gemini 直接带进命令行；官方已宣布迁移到 Antigravity。；[Cursor CLI](https://cursor.com/cli) — 把 Cursor 的 Agent 能力带进终端、GitHub Actions 与自动化脚本。
+
+### 07 · 排行榜与基准（LEADERBOARDS，24 个）
+别被单张榜单带节奏。人类偏好、编程与终端、多模态、中文榜单、真实用量与评测机构，交叉验证再做决定。
+子类：综合与人类偏好(6)、编程与终端(7)、多模态与设计(3)、中文与区域榜单(3)、趋势与社区信号(2)、评测机构与研究(3)
+代表条目：[Arena（原 LMArena）](https://arena.ai/) — 大模型盲测竞技场：用户对两个匿名回答投票，形成文本、视觉、代码与视频等榜单。；[Artificial Analysis](https://artificialanalysis.ai/) — 独立模型评测：智能指数、输出速度、首 token 延迟与 API 价格一屏对比。；[LiveBench](https://livebench.ai/) — 抗污染的长程 AI 基准 2.0：模型要完成演示文稿、研究报告、修 Bug 与可运行应用。；[LLM-Stats](https://llm-stats.com/) — 聚合 300+ 模型的独立排行榜，按智能、速度与价格给出综合分。；[WhatModel](https://whatmodel.sh/) — 按“你的电脑或预算”筛选的模型榜：汇总多源评分，回答到底该用哪个模型。；[EQ-Bench](https://eqbench.com/) — 情商、创意写作与角色扮演等专项能力基准（EQ-Bench 4）。
+
+### 08 · 隐藏宝藏（HIDDEN GEMS，80 个）
+那些你还没想到，但会天天用到的。视觉创作、搜索研究、浏览器 Agent、应用生成、RAG、评测、本地推理、办公、机器人与安全。
+子类：图像与设计(8)、视频与音频(12)、AI 搜索与研究(9)、浏览器与电脑操作(6)、应用生成(6)、数据与 RAG(6)、评测与可观测(6)、本地与推理(6)、学习与社区(6)、办公与效率(6)、机器人与硬件(5)、安全与检测(4)
+代表条目：[Midjourney](https://www.midjourney.com/) — 审美与风格标杆的图像生成工具，适合概念艺术、海报与氛围图。；[Ideogram](https://ideogram.ai/) — 图内文字渲染强的生成与编辑平台，同时提供图像编辑与视频模型。；[Recraft](https://www.recraft.ai/) — 面向设计师的生成平台：位图、矢量、图标与品牌套件。；[Krea](https://www.krea.ai/) — 实时生成与增强一体的图像/视频工作室。；[即梦 AI](https://jimeng.jianying.com/) — 字节系一站式视觉创作平台，覆盖 AI 绘画与 AIGC 视频创作。；[LibLibAI 哩布哩布](https://www.liblib.art/) — 国内头部 AI 绘画模型与工作流社区，10 万+ 模型可在线使用。
+
+## 四条精选路线
+
+### 编程智能体工作台 — 把终端变成一支工程小队
+主 Agent + 模型切换 + 文档与浏览器 MCP + 方法论技能 + 用量统计，一套能直接开工的组合。
+[Claude Code](https://claude.com/product/claude-code) → [OpenCode](https://opencode.ai/) → [CC Switch](https://ccswitch.io/) → [Context7](https://github.com/upstash/context7) → [Playwright MCP](https://github.com/microsoft/playwright-mcp) → [skills.sh](https://www.skills.sh/) → [Superpowers](https://github.com/obra/superpowers) → [ccusage](https://github.com/ccusage/ccusage)
+
+### 自动化工作流 — 把重复流程交给画布和后台 Agent
+先用 n8n / Dify / Coze 把流程画出来，再用抓取、数据、评测与多模型路由补齐生产环节。
+[n8n](https://n8n.io/) → [Dify](https://dify.ai/) → [扣子 Coze](https://www.coze.cn/) → [Firecrawl](https://www.firecrawl.dev/) → [Sim](https://www.sim.ai/) → [Supabase](https://supabase.com/) → [Langfuse](https://langfuse.com/) → [OpenRouter](https://openrouter.ai/)
+
+### 多模态创作流 — 从一句提示词到可发布的图、视频与声音
+通用助手做策划，图像与视频模型出素材，语音与音乐模型补声音，再进节点工作台批量化。
+[Gemini](https://gemini.google.com/) → [Midjourney](https://www.midjourney.com/) → [即梦 AI](https://jimeng.jianying.com/) → [可灵 AI](https://klingai.com/) → [Runway](https://runway.com/) → [Suno](https://suno.com/) → [ElevenLabs](https://elevenlabs.io/) → [ComfyUI](https://www.comfy.org/)
+
+### 选型与情报 — 不被单张榜单带节奏
+人类偏好、独立评测、真实编程任务、终端 Agent 与真实用量五个视角交叉，再决定押注哪个模型。
+[Arena（原 LMArena）](https://arena.ai/) → [Artificial Analysis](https://artificialanalysis.ai/) → [SWE-bench](https://www.swebench.com/) → [Terminal-Bench](https://www.tbench.ai/) → [OpenRouter Rankings](https://openrouter.ai/rankings) → [AI 产品榜 AICPB](https://www.aicpb.com/)
+
+## 使用说明
+
+- 所有条目均附中文导语、为什么收录、三个亮点、适合人群与一条上手建议。
+- 链接与星数核验于 2026-12-27；价格与功能以官网为准。
+- 欢迎通过 GitHub Issue 提交遗漏或纠错。

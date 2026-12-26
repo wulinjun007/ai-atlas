@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Lovable">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070e"/><stop offset=".55" stop-color="#0a1024"/><stop offset="1" stop-color="#0c1636"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#C026D3" stop-opacity=".62"/><stop offset=".55" stop-color="#C026D3" stop-opacity=".16"/><stop offset="1" stop-color="#C026D3" stop-opacity="0"/></radialGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".35" stop-color="#C026D3"/><stop offset="1" stop-color="#C026D3" stop-opacity=".35"/></linearGradient>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".28"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#ffffff" fill-opacity=".11"/></pattern>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1"/></pattern>
+<filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#grid)"/>
+<circle cx="690" cy="220" r="300" fill="url(#glow)" opacity=".9"/>
+<circle cx="44" cy="456" r="180" fill="#C026D3" opacity=".10" filter="url(#blur)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="1"><line x1="48" y1="76" x2="752" y2="76"/><line x1="48" y1="420" x2="752" y2="420"/></g>
+<line x1="765.0" y1="265.3" x2="586.3" y2="341.6" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="715.9" y1="315.9" x2="586.3" y2="341.6" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="586.3" y1="341.6" x2="469.8" y2="253.0" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="469.8" y1="253.0" x2="452.3" y2="205.4" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="452.3" y1="205.4" x2="647.9" y2="192.3" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="608.1" y1="192.3" x2="647.9" y2="192.3" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<line x1="647.9" y1="192.3" x2="765.0" y2="265.3" stroke="#C026D3" stroke-opacity=".36" stroke-width="1.1"/>
+<circle cx="765.0" cy="265.3" r="17" fill="#C026D3" opacity=".10"/>
+<circle cx="765.0" cy="265.3" r="7" fill="#ffffff" opacity="0.96"/>
+<circle cx="715.9" cy="315.9" r="17" fill="#C026D3" opacity=".10"/>
+<circle cx="715.9" cy="315.9" r="7" fill="#C026D3" opacity="0.69"/>
+<circle cx="586.3" cy="341.6" r="17" fill="#C026D3" opacity=".10"/>
+<circle cx="586.3" cy="341.6" r="7" fill="#C026D3" opacity="0.94"/>
+<circle cx="469.8" cy="253.0" r="20" fill="#C026D3" opacity=".10"/>
+<circle cx="469.8" cy="253.0" r="10" fill="#C026D3" opacity="0.67"/>
+<circle cx="452.3" cy="205.4" r="17" fill="#C026D3" opacity=".10"/>
+<circle cx="452.3" cy="205.4" r="7" fill="#C026D3" opacity="0.71"/>
+<circle cx="608.1" cy="192.3" r="15" fill="#C026D3" opacity=".10"/>
+<circle cx="608.1" cy="192.3" r="5" fill="#C026D3" opacity="0.94"/>
+<circle cx="647.9" cy="192.3" r="17" fill="#C026D3" opacity=".10"/>
+<circle cx="647.9" cy="192.3" r="7" fill="#C026D3" opacity="0.78"/>
+<circle cx="604" cy="242" r="150" fill="none" stroke="#ffffff" stroke-opacity=".10" stroke-width="1" stroke-dasharray="2 7"/>
+<circle cx="604" cy="242" r="108" fill="none" stroke="#C026D3" stroke-opacity=".24" stroke-width="1.2"/>
+<text x="752" y="398" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="150" fill="url(#acc)" opacity=".16">259</text>
+<g transform="translate(48 102)"><rect width="74" height="74" rx="20" fill="#0b1124" stroke="#C026D3" stroke-opacity=".52" stroke-width="1.3"/><rect x="1" y="1" width="72" height="72" rx="19" fill="url(#glow)" opacity=".32"/><text x="37" y="49" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="800" font-size="34" fill="#ffffff">L</text></g>
+<text x="48" y="58" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="3.2" fill="#e7eeff" opacity=".86">AI ATLAS · 2026</text>
+<text x="752" y="58" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.2" fill="#9fb2d8" opacity=".9">NO. 259 / 302 · HIDDEN GEMS</text>
+<text x="50" y="164" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.6" fill="#C026D3">PRODUCT · 应用生成</text>
+<text x="46" y="274" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica, Arial, sans-serif" font-weight="800" font-size="58" letter-spacing="-1" fill="url(#fade)">Lovable</text>
+<g transform="translate(48 318)"><rect width="111" height="32" rx="16" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".16"/><circle cx="17" cy="16" r="4" fill="#C026D3"/><text x="29" y="21" font-family="SF Mono, Menlo, Consolas, monospace" font-size="13" fill="#dfe8fb" opacity=".9">lovable.dev</text></g>
+<text x="48" y="458" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Helvetica, Arial, sans-serif" font-size="16" fill="#a9b8d6">对话式生成可部署的全栈应用</text>
+<text x="752" y="458" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#7d90b6">CURATED BY AI ATLAS</text>
+<rect width="800" height="500" fill="url(#dots)" opacity=".7"/>
+<rect x=".75" y=".75" width="798.5" height="498.5" rx="0" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="1.5"/>
+</svg>
